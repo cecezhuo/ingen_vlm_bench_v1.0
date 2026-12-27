@@ -1,0 +1,70 @@
+# NOTICE — Third-Party Models and Data
+
+This repository contains research code, benchmark metadata, experiment
+results, and documentation. Third-party models and datasets remain subject
+to their own licenses and terms. The repository's code license does not
+override those terms.
+
+## 1. Open Images dataset
+
+The broad benchmark manifest identifies Open Images as its image source.
+The manifest records the following license for its 566 image records:
+
+- Creative Commons Attribution 2.0 (CC BY 2.0)
+- License: https://creativecommons.org/licenses/by/2.0/
+- Dataset information: https://storage.googleapis.com/openimages/web/index.html
+
+Image-level attribution fields, including author and source URL, are retained
+in `data/manifest.csv` where available.
+
+The original benchmark image files are not included in this repository.
+Users who independently obtain images must follow the applicable source
+license and attribution requirements.
+
+## 2. OpenCLIP
+
+The project evaluated OpenCLIP ViT-B/32 using the pretrained checkpoint:
+
+- Architecture: ViT-B/32
+- Pretrained weights: `laion2b_s34b_b79k`
+- Model library: https://github.com/mlfoundations/open_clip
+
+The model weights are distributed separately from this repository.
+Users must review the model card and license associated with the checkpoint
+before downloading or using it.
+
+## 3. Chinese-CLIP
+
+The project evaluated:
+
+- Model: `OFA-Sys/chinese-clip-vit-base-patch16`
+- Model repository: https://huggingface.co/OFA-Sys/chinese-clip-vit-base-patch16
+
+The pretrained weights are not included in this repository. Consult the
+model repository for its license, intended use, and usage conditions.
+
+## 4. SigLIP 2
+
+The project evaluated:
+
+- Model: `google/siglip2-base-patch16-224`
+- Model repository: https://huggingface.co/google/siglip2-base-patch16-224
+
+The pretrained weights are not included in this repository. Consult the
+model repository and its associated documentation for applicable terms.
+
+## 5. Software dependencies
+
+This project uses third-party Python packages, including OpenCLIP,
+Transformers, PyTorch, scikit-learn, pandas, NumPy, and OpenCV in relevant
+experiments. Each dependency retains its own license.
+
+Installing a dependency does not change the license of this repository or
+grant rights beyond those provided by the dependency's authors.
+
+## 6. Scope of this notice
+
+This notice records the sources and checkpoint identifiers observed in the
+project notebooks and manifest. It is not a substitute for reviewing the
+current license and usage terms of each third-party asset before redistribution
+or commercial deployment.
